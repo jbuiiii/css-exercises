@@ -7,14 +7,31 @@ body {
   width: 400px;
   background: white;
   margin: 16px auto;
+  /* Forgot padding here works */
+  padding: 8px;
 }
 
 .title,
 .content,
 .button-container {
+  font-size: 16px;
   background: dodgerblue;
+  margin: 8px;
+  padding: 6px;
 }
 
+.content {
+  padding: 16px;
+}
+
+.button-container {
+  text-align: center;
+}
+
+/* Display block was to note */
 button {
   background: white;
+  display: block;
+  margin: 0 auto;
+  padding: 8px 24px;
 }
