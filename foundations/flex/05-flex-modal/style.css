@@ -20,7 +20,32 @@ body {
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  display: flex;
+  gap: 18px;
+  padding: 16px;
 }
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header {
+  display: flex;
+  /* Row not necessary, default. */
+  flex-direction: row;
+  align-items: center;
+
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.title {
+  margin-right: auto;
+}
+
+
 
 .icon {
   color: royalblue;
@@ -33,6 +58,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
 .close-button {
